@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="teal_button">#2d695e</color>
+    <color name="teal_button_pressed">#1e473f</color>
+    <color name="teal_dark">#183c35</color>
+    <color name="status_green_text">#15803d</color>
+    <color name="status_green_border">#22c55e</color>
+    <color name="status_red_text">#dc2626</color>
+    <color name="status_red_border">#ef4444</color>
+    <color name="bg_light">#f8fafc</color>
+    <color name="text_label">#475569</color>
+    <color name="text_dark">#1e293b</color>
+    <color name="input_border">#cbd5e1</color>
+    <color name="input_focused">#2d695e</color>
+</resources>

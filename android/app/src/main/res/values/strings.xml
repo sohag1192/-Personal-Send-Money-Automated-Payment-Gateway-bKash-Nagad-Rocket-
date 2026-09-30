@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Payment SMS Gateway</string>
+    <string name="grant_sms_permissions">GRANT SMS PERMISSIONS</string>
+    <string name="sync_recent_sms">SYNC RECENT SMS</string>
+    <string name="server_api_url">Server API URL</string>
+    <string name="bearer_token">Bearer Token</string>
+    <string name="save_server_settings">SAVE SERVER SETTINGS</string>
+    <string name="connect_to_server">CONNECT TO SERVER</string>
+    <string name="disconnect_from_server">DISCONNECT FROM SERVER</string>
+    <string name="refresh_server_status">REFRESH SERVER STATUS</string>
+    <string name="test_payload_sender_number">Test Payload Sender Number</string>
+    <string name="test_payload_full_sms">Test Payload Full SMS</string>
+    <string name="send_test_payload">SEND TEST PAYLOAD</string>
+</resources>

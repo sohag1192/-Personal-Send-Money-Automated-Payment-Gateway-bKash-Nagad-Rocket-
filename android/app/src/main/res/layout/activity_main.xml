@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#ffffff"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingLeft="20dp"
+        android:paddingRight="20dp"
+        android:paddingTop="16dp"
+        android:paddingBottom="24dp">
+
+        <!-- SMS Permission Status -->
+        <TextView
+            android:id="@+id/tvPermissionStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SMS read/receive: Granted"
+            android:textColor="#334155"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Grant Permissions Button -->
+        <Button
+            android:id="@+id/btnGrantPermissions"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="@string/grant_sms_permissions"
+            android:textColor="#ffffff"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:background="@drawable/btn_teal"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Sync Recent SMS Button -->
+        <Button
+            android:id="@+id/btnSyncRecentSms"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="@string/sync_recent_sms"
+            android:textColor="#ffffff"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:background="@drawable/btn_teal"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Server API URL Label & Input -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/server_api_url"
+            android:textColor="#475569"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp" />
+
+        <EditText
+            android:id="@+id/etServerUrl"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="http://your-server-ip/bkash/index.php"
+            android:textColor="#0f172a"
+            android:textSize="15sp"
+            android:inputType="textUri"
+            android:layout_marginBottom="18dp" />
+
+        <!-- Bearer Token Label & Input -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/bearer_token"
+            android:textColor="#475569"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp" />
+
+        <EditText
+            android:id="@+id/etBearerToken"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="BKASH_PERSONAL_2026_SECRET_KEY"
+            android:textColor="#0f172a"
+            android:textSize="15sp"
+            android:inputType="text"
+            android:layout_marginBottom="18dp" />
+
+        <!-- Connection Status Box -->
+        <LinearLayout
+            android:id="@+id/boxConnectionStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="50dp"
+            android:padding="10dp"
+            android:orientation="vertical"
+            android:background="@drawable/bg_status_box"
+            android:gravity="center"
+            android:layout_marginBottom="18dp">
+
+            <TextView
+                android:id="@+id/tvConnectionStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Connection status: Disconnected / Offline"
+                android:textColor="@color/status_red_text"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvDeviceStatusMeta"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Device ID: - | Heartbeat: Inactive"
+                android:textColor="#64748b"
+                android:textSize="11sp"
+                android:layout_marginTop="2dp" />
+        </LinearLayout>
+
+        <!-- Save Server Settings Button -->
+        <Button
+            android:id="@+id/btnSaveSettings"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="@string/save_server_settings"
+            android:textColor="#ffffff"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:background="@drawable/btn_teal"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Connect To Server Button -->
+        <Button
+            android:id="@+id/btnConnectServer"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="@string/connect_to_server"
+            android:textColor="#ffffff"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:background="@drawable/btn_teal"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Disconnect From Server Button -->
+        <Button
+            android:id="@+id/btnDisconnectServer"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="@string/disconnect_from_server"
+            android:textColor="#ffffff"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:background="@drawable/btn_teal"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Refresh Server Status Button -->
+        <Button
+            android:id="@+id/btnRefreshStatus"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="@string/refresh_server_status"
+            android:textColor="#ffffff"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:background="@drawable/btn_teal"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Test Payload Sender Number Label & Input -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/test_payload_sender_number"
+            android:textColor="#475569"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp" />
+
+        <EditText
+            android:id="@+id/etTestSender"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="01712345678"
+            android:textColor="#0f172a"
+            android:textSize="15sp"
+            android:inputType="phone"
+            android:layout_marginBottom="18dp" />
+
+        <!-- Test Payload Full SMS Label & Input -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/test_payload_full_sms"
+            android:textColor="#475569"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp" />
+
+        <EditText
+            android:id="@+id/etTestSms"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="NAGAD: You have received Tk 1200 from 01712345678. Ref myhome2. TrxID 9ABCDE1235."
+            android:textColor="#0f172a"
+            android:textSize="14sp"
+            android:inputType="textMultiLine"
+            android:minLines="2"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Send Test Payload Button -->
+        <Button
+            android:id="@+id/btnSendTestPayload"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="@string/send_test_payload"
+            android:textColor="#ffffff"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:background="@drawable/btn_teal"
+            android:layout_marginBottom="20dp" />
+
+    </LinearLayout>
+</ScrollView>
